@@ -15,8 +15,7 @@ Once you've created these files, commit them to your local repository and then t
 Rubric
 
 ##Week 1 Rubric
-Submitted on time = 5 pts
-
+-    Submitted on time = 5 pts
 -    First name and last name emitted to console = 3 pts
 -    Executes without javascript errors = 2 pts
 -    Has correct file names and organization = 2 pts
