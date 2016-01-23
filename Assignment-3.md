@@ -1,6 +1,4 @@
-#Assignment 3
-
-##Week 3 - True Crime
+#Week 3 - True Crime
 
 Due Tuesday by 11:59pm  
 
